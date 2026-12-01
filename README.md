@@ -281,8 +281,7 @@ Suggested GitHub topics: `react`, `nodejs`, `express`, `mongodb`, `mongoose`, `r
 ### AI Assistant
 ![AIassistant](screenshots/AIassistant.png)
 
-### waiterDashBoard
-![waiterDashboard](screenshots/ownerDashboard.png)
+
 
 ### Tables
 ![Tables](screenshots/Tables.png)
