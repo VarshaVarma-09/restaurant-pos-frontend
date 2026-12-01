@@ -110,24 +110,6 @@ Cashier access is intentionally limited to billing and summary reporting; itemwi
 
 Order statuses are **Open**, **In Progress**, **Completed** and **Cancelled**. KOT statuses are **Queued**, **Preparing**, **Ready**, **Served**, **Cancelled** and legacy **Closed**.
 
-## Screenshots and demo
-
-No application screenshots or demo video are included yet. Add genuine captures to [`screenshots/`](screenshots/README.md) and link them here when available.
-
-| Screen | Screenshot |
-| --- | --- |
-| Dashboard | Not yet added |
-| Orders | Not yet added |
-| Tables | Not yet added |
-| Menu Management | Not yet added |
-| Kitchen Display | Not yet added |
-| Billing | Not yet added |
-| Reports | Not yet added |
-| Settings | Not yet added |
-| AI Restaurant Assistant | Not yet added |
-
-**Demo video:** reserved for a future walkthrough.
-
 ## Run locally
 
 ### Requirements
@@ -147,7 +129,7 @@ npm install
 cd ..
 ```
 
-The existing GitHub remote is named for the original frontend repository; it contains the combined project after publication. Do not assume a clone URL will change as part of these local edits.
+The existing GitHub remote is named for the original frontend repository; it contains the combined project after publication. 
 
 ### 2. Configure MongoDB and backend environment
 
@@ -252,11 +234,7 @@ The integration suite starts a temporary MongoDB replica set using `mongodb-memo
 
 Created by **Varsha Varma**. See the GitHub profile at [VarshaVarma-09](https://github.com/VarshaVarma-09).
 
-## Repository presentation
 
-Suggested repository description: **Full-stack Restaurant POS and Billing System with RBAC, order management, kitchen workflows, billing, analytics and Gemini AI integration.**
-
-Suggested GitHub topics: `react`, `nodejs`, `express`, `mongodb`, `mongoose`, `restaurant-pos`, `billing-system`, `role-based-access-control`, `full-stack`.
 
 
 ---
