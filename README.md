@@ -129,8 +129,6 @@ npm install
 cd ..
 ```
 
-The existing GitHub remote is named for the original frontend repository; it contains the combined project after publication. 
-
 ### 2. Configure MongoDB and backend environment
 
 Copy the backend template and edit the local copy:
@@ -225,7 +223,6 @@ The integration suite starts a temporary MongoDB replica set using `mongodb-memo
 
 ## Future enhancements
 
-- Add verified screenshots and a short demo walkthrough.
 - Add automated frontend component and end-to-end workflow coverage.
 - Explore a real payment provider integration with its required compliance and reconciliation flows.
 - Improve deployment and operational documentation if the project later moves beyond local portfolio use.
@@ -233,10 +230,6 @@ The integration suite starts a temporary MongoDB replica set using `mongodb-memo
 ## Author
 
 Created by **Varsha Varma**. See the GitHub profile at [VarshaVarma-09](https://github.com/VarshaVarma-09).
-
-
-
-
 ---
 
 ## Screenshots
@@ -258,8 +251,6 @@ Created by **Varsha Varma**. See the GitHub profile at [VarshaVarma-09](https://
 
 ### AI Assistant
 ![AIassistant](screenshots/AIassistant.png)
-
-
 
 ### Tables
 ![Tables](screenshots/Tables.png)
